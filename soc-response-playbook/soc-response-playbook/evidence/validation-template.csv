@@ -1,0 +1,8 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"exit 0; 24 valid, 0 rejected, 12 incidents",exit 0; valid=24 rejected=0 incidents=12,PASS,evidence/T01.log
+T02,Missing or empty input,exit 1; input file is empty,exit 1; ERROR: input file is empty; 0 files,PASS,evidence/T02.log
+T03,Constraint violation,exit 2; rejected=2; invalid severity: critical; duplicate alert_id,exit 2; valid=1 rejected=2 incidents=1 / REJECTED line 3: invalid severity: critical / REJECTED line 4: duplicate alert_id: TEST-0001; 2 files,PASS,evidence/T03.log
+T04,Missing field value,exit 2; rejected=1; missing asset,exit 2; valid=1 rejected=1 incidents=1 / REJECTED line 3: missing asset; 2 files,PASS,evidence/T04.log
+T05,Matches Task 03 queue,12 of 12 incidents have the same priority and alerts,12 of 12 match,PASS,evidence/T05.log
+T06,Containment is gated,"3 complete options; every planned containment needs approval, none executed",3 complete options; 10 of 10 incidents gated and not executed,PASS,evidence/T06.log
+T07,Playbook agrees with rule file,4 of 4 priority time targets match,4 of 4 match,PASS,evidence/T07.log

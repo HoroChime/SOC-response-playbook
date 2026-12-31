@@ -1,0 +1,2 @@
+tests/inputs/missing_value.csv
+observed: exit 2; valid=1 rejected=1 incidents=1 / REJECTED line 3: missing asset; 2 files

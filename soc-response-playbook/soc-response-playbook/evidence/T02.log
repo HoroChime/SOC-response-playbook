@@ -1,0 +1,2 @@
+tests/inputs/empty.csv
+observed: exit 1; ERROR: input file is empty; 0 files

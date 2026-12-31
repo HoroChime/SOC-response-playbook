@@ -1,0 +1,5 @@
+priority,acknowledge_within,escalate_to,update_every
+P1,15 minutes,Incident lead and system owner,1 hour
+P2,1 hour,L2 analyst,4 hours
+P3,8 hours,L1 analyst queue (L2 if checks find more),end of shift
+P4,24 hours,No escalation (daily review),daily

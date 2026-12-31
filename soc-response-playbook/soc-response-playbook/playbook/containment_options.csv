@@ -1,0 +1,4 @@
+event,evidence_needed_first,containment_option,approver,rollback
+login_failed,"Authentication log shows an unrecognised source, or a success after repeated failures","Lock the affected account and end its sessions",Incident lead and system owner,"Verify the user by a known contact, reset the credential, unlock"
+policy_denied,"Policy log shows repeated or deliberate attempts at a restricted action","Restrict the account's or host's access to the targeted resource",Incident lead and system owner,"Restore the recorded previous permissions"
+health_check,"Host evidence of compromise or failure, not the severity label alone","Isolate the host from the lab network",Incident lead and system owner,"Reconnect after the host is checked and the owner agrees"

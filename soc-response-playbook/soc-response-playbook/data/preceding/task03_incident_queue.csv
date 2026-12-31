@@ -1,0 +1,13 @@
+incident_id,priority,asset,window_start_utc,rule,evidence_strength,alert_ids
+INC-01,P1,LAB-02,2026-01-01T18:00Z,high-severity security event plus at least one other security event,Weak,ALERT-0012 ALERT-0013 ALERT-0015 ALERT-0016
+INC-02,P1,LAB-03,2026-01-02T00:00Z,high-severity security event plus at least one other security event,Moderate,ALERT-0018 ALERT-0019 ALERT-0022
+INC-03,P2,LAB-01,2026-01-01T18:00Z,one high-severity security event,Weak,ALERT-0011 ALERT-0014
+INC-04,P2,LAB-02,2026-01-02T06:00Z,one high-severity security event,Weak,ALERT-0024
+INC-05,P2,LAB-03,2026-01-01T12:00Z,"two or more security events, none high",Weak,ALERT-0006 ALERT-0008 ALERT-0010
+INC-06,P2,LAB-01,2026-01-02T00:00Z,"two or more security events, none high",Moderate,ALERT-0017 ALERT-0020 ALERT-0021
+INC-07,P3,LAB-02,2026-01-01T06:00Z,"one security event, not high",Weak,ALERT-0004
+INC-08,P3,LAB-03,2026-01-01T06:00Z,"one security event, not high",Weak,ALERT-0001 ALERT-0002
+INC-09,P3,LAB-02,2026-01-01T12:00Z,"one security event, not high",Weak,ALERT-0005
+INC-10,P3,LAB-01,2026-01-02T06:00Z,high severity on a health check only,Weak,ALERT-0023
+INC-11,P4,LAB-01,2026-01-01T06:00Z,"health checks only, none high",Weak,ALERT-0003
+INC-12,P4,LAB-01,2026-01-01T12:00Z,"health checks only, none high",Weak,ALERT-0007 ALERT-0009
